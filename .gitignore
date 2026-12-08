@@ -1,0 +1,20 @@
+# Dependências
+node_modules/
+.pnpm-store/
+
+# Artefatos de Build
+dist/
+build/
+*.tsbuildinfo
+
+# Variáveis de Ambiente e Segredos
+.env
+.env.local
+.env.production
+*.pem
+
+# Sistema Operacional e IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

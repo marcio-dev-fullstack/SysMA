@@ -1,0 +1,21 @@
+===================================================
+SisMA (Sistema de Meio Ambiente) - Guia de Comandos v3.0.0
+===================================================
+
+1. INSTALAÇÃO E EXECUÇÃO LOCAL:
+   npm install
+   npm run dev
+
+2. COMPILAÇÃO E VERIFICAÇÃO DE TIPOS:
+   npm run build
+
+3. TESTE DE PRÉ-VISUALIZAÇÃO DA BUILD:
+   npm run preview
+
+4. APLICAÇÃO DE MIGRAÇÕES NO SUPABASE:
+   supabase db push
+   (ou execute o script SQL em supabase/migrations/20261208000000_sisma_v3_schema_and_rls.sql no editor SQL do Supabase)
+
+5. SUPORTE TÉCNICO E DESENVOLVIMENTO:
+   Desenvolvido por ZENTIX Engenharia & Tecnologia
+   WhatsApp de Suporte: (62) 99646-6033
