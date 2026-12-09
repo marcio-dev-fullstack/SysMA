@@ -110,8 +110,7 @@ O projeto possui integração contínua configurada no arquivo `.github/workflow
 ## 🏢 Desenvolvido por Zentix Engenharia & Tecnologia
 
 **Zentix Engenharia & Tecnologia** — Soluções de alta performance em engenharia e tecnologia GovTech.
-
-
+* 🌐 **Website**: <a href="https://zentix.eng.br" target="_blank" rel="noopener noreferrer">https://zentix.eng.br</a>
 
 * **Responsável Técnico**: Marcio Rodrigues de Oliveira
 * **WhatsApp**: (62) 99646-6033
